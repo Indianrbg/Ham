@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🌹 Happy New Year 2027 | Sonu Shrivastav</title>
+<meta name="claude:search" content="A festive Happy New Year 2027 greeting page in Hindi and English from Sonu Shrivastav, with a spinning 3D rose, fireworks, petals, music and share buttons.">
+<meta name="description" content="आपके लिए नववर्ष 2027 की एक खास शुभकामना 🌹">
+<meta property="og:title" content="🌹 Happy New Year 2027 – Sonu Shrivastav की तरफ से">
+<meta property="og:description" content="आपके लिए एक खास शुभकामना। खोलकर देखिए ✨">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Baloo 2',sans-serif;color:#fff6e8;text-align:center;background:#061540;overflow-x:hidden;min-height:100%}
+.bg{position:fixed;inset:-20%;z-index:0;background:radial-gradient(circle at 20% 25%,#ff2d8766,transparent 30%),radial-gradient(circle at 80% 30%,#22c8ff55,transparent 30%),radial-gradient(circle at 50% 85%,#ffb30055,transparent 35%);animation:drift 12s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(8%,-6%) rotate(20deg);filter:hue-rotate(90deg)}}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#sky{z-index:1}#rain{z-index:5}
+main{position:relative;z-index:2;padding:16px}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px}
+h1{font-size:clamp(2.3rem,10vw,5.5rem);line-height:1.15;animation:zoom 4s ease-in-out infinite}
+.w{display:inline-block;white-space:nowrap;margin:0 .15em}
+.c{display:inline-block;animation:hue 5s linear infinite;text-shadow:0 0 8px currentColor,0 0 24px currentColor}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+@keyframes zoom{50%{transform:scale(1.06)}}
+.name{font-size:clamp(1.2rem,5.5vw,2.2rem);font-weight:800}
+.stage{position:relative;width:260px;height:260px;perspective:800px}
+.rose{position:absolute;left:50%;top:62%;transform-style:preserve-3d;animation:spin 10s linear infinite}
+@keyframes spin{from{transform:rotateX(-32deg) rotateY(0)}to{transform:rotateX(-32deg) rotateY(360deg)}}
+.p{position:absolute;transform-origin:50% 100%;border-radius:48% 52% 46% 46%/56% 60% 42% 42%;box-shadow:inset 0 2px 2px #ffb3c0,inset 0 8px 12px #ff3d6466,inset 0 -22px 26px #2b000a,0 2px 7px #0007}
+.p:nth-child(4n)::after{content:'';position:absolute;left:30%;top:16%;width:6px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#fff3 60%,transparent)}
+.stage::before{content:'';position:absolute;inset:25px;border-radius:50%;background:radial-gradient(#ff2d6088,transparent 68%);animation:zoom 3s infinite}
+.by{color:#ffd36b;font-size:.95rem}
+.count{display:flex;gap:8px}.count span{background:#0006;border:1px solid #ffd36b66;border-radius:12px;padding:4px 10px;min-width:62px;font-size:.8rem}.count b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.maker{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.maker input{font:inherit;padding:8px 16px;border-radius:30px;border:2px solid #ffd36b;background:#0007;color:#fff;text-align:center;width:240px}
+footer small{display:block;margin-top:6px;font-size:.75rem;opacity:.85}footer a{color:#ffd36b}
+.leaf{position:absolute;width:54px;height:100px;left:-27px;top:-100px;transform-origin:50% 100%;background:linear-gradient(#43b56a,#0c4a27);border-radius:100% 0}
+.stage i{position:absolute;font-style:normal;animation:tw 2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.3) translateY(-8px)}}
+.msg{max-width:620px;margin:0 auto 28px;padding:26px 20px;font-size:1.15rem;line-height:1.8;background:#0d2260cc;border:1px solid #ffd36b88;border-radius:28px;box-shadow:0 0 40px #ff2d8755}
+.msg p{margin-bottom:16px}.msg b{color:#ffd36b;font-size:1.3rem;display:block;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+button,.btn{font:800 1.05rem 'Baloo 2',sans-serif;border:0;border-radius:40px;padding:12px 22px;cursor:pointer;color:#fff;background:linear-gradient(90deg,#ff2d87,#ff8a00);text-decoration:none;box-shadow:0 4px 18px #0006}
+.btn.wa{background:#128c4a}
+button:focus-visible,.btn:focus-visible{outline:3px solid #fff}
+#link{width:min(100%,420px);margin:14px auto 0;display:block;padding:9px;border-radius:12px;border:1px solid #ffd36b88;background:#0004;color:#fff;text-align:center}
+#toast{min-height:1.6em;margin-top:8px;color:#ffd36b}
+footer{padding:26px 0 14px}
+#load{position:fixed;inset:0;z-index:20;background:#16042b;display:grid;place-content:center;font-size:4rem;transition:opacity .6s}
+#load span{animation:zoom .8s infinite;display:block;font-size:4rem}
+#load.off{opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.bg,h1,.c{animation:none}.rose{animation-duration:30s}}
+.stage{width:min(94vw,440px);height:min(94vw,440px)}.stage canvas{position:relative;width:100%;height:100%;pointer-events:auto;cursor:pointer}
+#vbox canvas{position:static;width:min(70vw,270px);height:auto;border-radius:18px;border:2px solid #ffd36b;margin:14px auto;display:block}
+button:disabled{opacity:.5}
+</style>
+</head>
+<body>
+<div id="load"><span>🌹</span></div>
+<div class="bg"></div>
+<canvas id="sky"></canvas><canvas id="rain"></canvas>
+<main>
+<section class="hero">
+  <h1 id="title" aria-label="Happy New Year 2027">HAPPY NEW YEAR 2027</h1>
+  <div class="stage" id="stage" role="img" aria-label="घूमता हुआ लाल गुलाब"><canvas id="rosec" width="700" height="700"></canvas></div>
+  <div class="name" id="name">SONU SHRIVASTAV की तरफ से</div>
+  <div class="by">✨ Presented by Sonu Shrivastav ✨</div>
+  <div class="count" id="count"></div>
+  <div class="maker"><input id="who" maxlength="24" placeholder="अपना नाम लिखें" aria-label="अपना नाम"><label class="btn" for="pic">📷 फोटो लगाएँ</label><input type="file" id="pic" accept="image/*" hidden><button id="make">✨ मेरा Greeting बनाएँ</button></div>
+  <div class="btns"><button id="music" aria-pressed="false">🎵 Music On</button><button id="boom">🎆 जश्न मनाएँ</button></div>
+</section>
+<section class="msg">
+  <p>नया साल सिर्फ कैलेंडर बदलने का नाम नहीं,<br>बल्कि अपनी किस्मत और अपनी मेहनत बदलने का मौका है।</p>
+  <p>जो सपने अधूरे रह गए, उन्हें पूरा करने का संकल्प लो।<br>जो मुश्किलें रास्ते में आईं, उनसे सीखकर आगे बढ़ो।<br>अपनी मेहनत पर भरोसा रखो और तब तक मत रुको,<br>जब तक तुम्हारी मेहनत तुम्हारी पहचान न बन जाए।</p>
+  <p><b>नया साल, नई सोच, नए सपने और नई उड़ान!</b>आप सभी को नववर्ष 2027 की हार्दिक शुभकामनाएं!</p>
+</section>
+<div class="btns">
+  <a class="btn wa" id="wa" target="_blank" rel="noopener">💬 WhatsApp पर भेजें</a>
+  <button id="copy">🔗 Copy Link</button>
+  <button id="share">📤 Share</button>
+</div>
+<input id="link" readonly aria-label="वेबसाइट का लिंक">
+<div id="toast" aria-live="polite"></div>
+<section style="margin-top:22px"><div class="btns"><button id="vid">🎬 वीडियो बनाएँ</button><button id="save" hidden>⬇️ वीडियो डाउनलोड करें</button><button id="sendv" hidden>📲 वीडियो भेजें / सेव करें</button></div><div id="vbox"></div><div id="vmsg" aria-live="polite"></div></section>
+<footer>Created with Love ❤️ By Sonu Shrivastav<small>ऐसा सॉफ्टवेयर / वेबसाइट बनवाने के लिए: <a href="tel:+918340748532">8340748532</a></small></footer>
+</main>
+<script>
+const SHARE_URL=/claude/.test(location.hostname)?'https://claude.ai/artifact/N95yCZ87bJK9APCLP3L9na':'';
+const $=id=>document.getElementById(id),R=(a,b)=>a+Math.random()*(b-a);
+
+/* rainbow letters */
+function rainbow(el,text){
+  let n=0;el.textContent='';
+  text.split(' ').forEach(word=>{
+    const w=document.createElement('span');w.className='w';
+    const parts=Intl.Segmenter?[...new Intl.Segmenter('hi').segment(word)].map(s=>s.segment):[word];
+    parts.forEach(ch=>{const s=document.createElement('span');s.className='c';s.textContent=ch;s.style.color=`hsl(${n++*31%360},100%,66%)`;s.style.animationDelay=-n*.2+'s';w.append(s)});
+    el.append(w,' ');
+  });
+}
+rainbow($('title'),'HAPPY NEW YEAR 2027');rainbow($('name'),'SONU SHRIVASTAV की तरफ से');
+$('title').prepend('🌹 ');$('title').append('🌹');
+
+/* layered rose: outer petals first, tight spiral bud last */
+const RINGS=[[5,1],[5,.86],[5,.72],[4,.59],[4,.47],[3,.37],[3,.28],[3,.2],[3,.13]];
+function petalRose(g,cx,cy,k,time,bloom){
+  g.save();g.translate(cx,cy);g.scale(1,.9);g.rotate(time*.00022);
+  RINGS.forEach(([n,size],ring)=>{
+    const r=k*size*(1-(1-bloom)*.55*(1-ring/12));
+    for(let i=0;i<n;i++){
+      g.save();g.rotate(i*6.283/n+ring*1.13);
+      const w=1+.05*Math.sin(i*5+ring);
+      g.beginPath();g.moveTo(0,r*.16);
+      g.bezierCurveTo(-r*.8*w,r*.08,-r*1.02*w,-r*.72,-r*.42,-r*.94);
+      g.bezierCurveTo(-r*.2,-r*1.07,-r*.08,-r*.95,0,-r*.97);
+      g.bezierCurveTo(r*.1,-r*1.04,r*.24,-r*1.07,r*.44,-r*.93);
+      g.bezierCurveTo(r*1.02*w,-r*.7,r*.8*w,r*.08,0,r*.16);
+      const c=g.createRadialGradient(0,-r*.1,r*.05,0,-r*.25,r*.84);
+      c.addColorStop(0,'#3d0012');c.addColorStop(.5,ring>5?'#a10030':'#c20535');c.addColorStop(.86,'#f0184f');c.addColorStop(1,'#ff6f91');
+      g.shadowColor='rgba(25,0,8,.75)';g.shadowBlur=k*.08;g.shadowOffsetY=k*.012;g.fillStyle=c;g.fill();
+      g.shadowColor='transparent';g.strokeStyle='rgba(255,170,190,.55)';g.lineWidth=Math.max(1,r*.012);g.stroke();
+      g.restore();
+    }
+  });
+  g.lineCap='round';
+  for(let i=0;i<7;i++){const r=k*(.11-i*.013),a=i*2.2;g.beginPath();g.arc(Math.cos(a)*k*.008,Math.sin(a)*k*.008,r,a,a+3.9);g.strokeStyle='#38000f';g.lineWidth=k*.022;g.stroke();g.beginPath();g.arc(0,0,r+k*.012,a+.2,a+3.6);g.strokeStyle=i%2?'#ff4a75':'#e0164a';g.lineWidth=k*.012;g.stroke()}
+  g.restore();
+}
+function drawRose(g,cx,cy,k,time,bloom){
+  g.save();
+  const glow=g.createRadialGradient(cx,cy,0,cx,cy,k*1.4);glow.addColorStop(0,'rgba(255,60,110,.45)');glow.addColorStop(1,'rgba(255,60,110,0)');
+  g.fillStyle=glow;g.fillRect(cx-k*1.5,cy-k*1.5,k*3,k*3);
+  g.strokeStyle='#1f6b33';g.lineWidth=k*.07;g.lineCap='round';g.beginPath();g.moveTo(cx,cy+k*.2);g.quadraticCurveTo(cx+k*.14,cy+k*.75,cx-k*.02,cy+k*1.25);g.stroke();
+  for(const side of [-1,1]){g.save();g.translate(cx+k*.06,cy+k*(.78+side*.09));g.scale(side,1);g.rotate(-.35);const lg=g.createLinearGradient(0,-k*.14,0,k*.14);lg.addColorStop(0,'#46a85a');lg.addColorStop(1,'#0d4220');g.fillStyle=lg;g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(k*.28,-k*.25,k*.62,0);g.quadraticCurveTo(k*.28,k*.21,0,0);g.fill();g.restore()}
+  petalRose(g,cx,cy,k*.98,time,bloom);
+  g.restore();
+}
+/* visitor photo: stays on this device */
+let photo=null;
+function drawPhoto(g,x,y,r){
+  if(!photo)return;
+  const m=Math.min(photo.width,photo.height);
+  g.save();g.beginPath();g.arc(x,y,r,0,7);g.shadowColor='#ffd36b';g.shadowBlur=30;g.fillStyle='#ffd36b';g.fill();g.shadowBlur=0;g.beginPath();g.arc(x,y,r-7,0,7);g.clip();
+  g.drawImage(photo,(photo.width-m)/2,(photo.height-m)/2,m,m,x-r,y-r,r*2,r*2);g.restore();
+}
+const rc=$('rosec'),rg=rc.getContext('2d');
+let born=performance.now();
+const ease=p=>1-Math.pow(1-Math.min(1,Math.max(0,p)),3);
+rc.onclick=()=>born=performance.now();
+(function roseLoop(t){rg.clearRect(0,0,700,700);drawRose(rg,350,340,260,t||0,ease(((t||0)-born)/6000));drawPhoto(rg,350,590,100);requestAnimationFrame(roseLoop)})();
+['✨','💖','⭐','💛','✨','❤️','🌟','💕','✨','⭐'].forEach((e,i,a)=>{
+  const s=document.createElement('i'),t=i/a.length*6.28;s.textContent=e;
+  s.style.cssText=`left:${45+48*Math.cos(t)}%;top:${45+45*Math.sin(t)}%;animation-delay:${-i*.37}s`;$('stage').append(s);
+});
+
+/* fireworks, petals, confetti */
+const sky=$('sky'),rain=$('rain'),a=sky.getContext('2d'),b=rain.getContext('2d');
+let W,H,sparks=[],bits=[],last=0;
+function size(){W=innerWidth;H=innerHeight;sky.width=rain.width=W;sky.height=rain.height=H}
+size();addEventListener('resize',size);
+let rockets=[];
+const launch=(x=R(.1,.9)*W,y=R(.08,.5)*H)=>rockets.push({x,y:H,to:y});
+function boomSound(){if(!timer)return;const n=ac.sampleRate*.7,buf=ac.createBuffer(1,n,ac.sampleRate),d=buf.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=buf;f.type='lowpass';f.frequency.value=900;g.gain.value=.25;s.connect(f).connect(g).connect(ac.destination);s.start()}
+function city(){for(let x=0,i=0;x<W;x+=46,i++){const h=40+(i*53%90);a.globalAlpha=1;a.fillStyle='#0b0218';a.fillRect(x,H-h,42,h);a.fillStyle='#ffd36b';for(let y=H-h+8;y<H-8;y+=16)for(let k=6;k<36;k+=12)if((i*7+y+k)%5<2)a.fillRect(x+k,y,4,6)}}
+function burst(x,y){
+  boomSound();const hue=R(0,360);
+  for(let i=0;i<60;i++){const t=R(0,6.28),v=R(1,5);sparks.push({x,y,vx:Math.cos(t)*v,vy:Math.sin(t)*v,l:1,c:`hsl(${hue+R(-25,25)},100%,65%)`})}
+}
+const fall=(petal,y)=>({petal,x:R(0,W),y:y??R(-H,0),v:R(.6,1.8),r:R(0,6),s:petal?R(6,11):R(4,7),c:petal?`hsl(${R(340,358)},85%,${R(45,65)}%)`:`hsl(${R(0,360)},95%,60%)`});
+for(let i=0;i<22;i++)bits.push(fall(true));
+for(let i=0;i<35;i++)bits.push(fall(false));
+function frame(t){
+  a.clearRect(0,0,W,H);b.clearRect(0,0,W,H);
+  if(t-last>900){launch();last=t}
+  city();
+  rockets=rockets.filter(r=>{r.y-=11;a.globalAlpha=1;a.fillStyle='#ffe7a8';a.fillRect(r.x-1.5,r.y,3,16);if(r.y>r.to)return true;burst(r.x,r.y);return false});
+  sparks=sparks.filter(p=>(p.l-=.014)>0);
+  for(const p of sparks){p.x+=p.vx;p.y+=p.vy;p.vx*=.97;p.vy=p.vy*.97+.04;a.globalAlpha=p.l;a.fillStyle=p.c;a.beginPath();a.arc(p.x,p.y,2.4,0,7);a.fill()}
+  for(const p of bits){
+    p.y+=p.v;p.r+=.03;p.x+=Math.sin(p.r)*.8;if(p.y>H+15)Object.assign(p,fall(p.petal,-15));
+    b.save();b.translate(p.x,p.y);b.rotate(p.r);b.fillStyle=p.c;b.globalAlpha=.85;
+    if(p.petal){b.beginPath();b.ellipse(0,0,p.s,p.s*.6,0,0,7);b.fill()}else b.fillRect(-p.s/2,-p.s/4,p.s,p.s/2*Math.abs(Math.cos(p.r*2))+1);
+    b.restore();
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+$('boom').onclick=()=>{for(let i=0;i<6;i++)setTimeout(launch,i*180);for(let i=0;i<60;i++){bits.push(fall(false,R(-200,0)))}bits=bits.slice(-160)};
+
+/* music: generated in the browser, starts only on tap */
+let ac,timer,step=0,recOut=null;
+const tune=[523,659,784,1047,784,659,587,740,880,740,659,784,988,784,880,698];
+const lead=[784,988,1175,988,1319,1175,988,784,880,1047,1319,1047,1568,1319,1175,1047],bass=[196,165,220,147];
+function beat(n){
+  note(lead[n%16],.5,.09,'sine');note(lead[n%16]*2,.25,.025,'sine');
+  if(n%4==0){const b=bass[(n/4)%4|0];note(b,.9,.14,'triangle');note(b*2.5,.9,.04,'triangle');note(b*3,.9,.04,'triangle')}
+  if(n%2==0)note(70,.14,.22,'sine');
+}
+function note(f,d,v,type){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type=type||'triangle';o.frequency.value=f;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);if(recOut)g.connect(recOut);o.start(t);o.stop(t+d)}
+$('music').onclick=e=>{
+  const btn=e.currentTarget;
+  if(timer){clearInterval(timer);timer=0;ac.suspend();btn.textContent='🎵 Music On';btn.setAttribute('aria-pressed','false');return}
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+  timer=setInterval(()=>beat(step++),230);
+  btn.textContent='🔇 Music Off';btn.setAttribute('aria-pressed','true');
+};
+
+/* video */
+$('pic').onchange=e=>{const f=e.target.files[0];if(!f)return;const img=new Image(),r=new FileReader();img.onload=()=>{photo=img;say('फोटो लग गई ✅')};img.onerror=()=>say('यह फोटो नहीं खुली, दूसरी चुनें');r.onload=()=>img.src=r.result;r.readAsDataURL(f)};
+const LINES=[['पुरानी हार को भूल जाओ,','नई जीत का इरादा करो!'],['सपने बड़े रखो,','मेहनत उससे भी बड़ी!'],['रुकना नहीं, झुकना नहीं,','2027 तुम्हारा साल है!']];
+let file=null;
+function scene(g,t,parts){
+  const bg=g.createLinearGradient(0,0,0,1280);bg.addColorStop(0,'#020b2e');bg.addColorStop(.45,'#123a8c');bg.addColorStop(.75,'#4b1670');bg.addColorStop(1,'#0a0420');
+  g.globalAlpha=1;g.fillStyle=bg;g.fillRect(0,0,720,1280);
+  for(let n=0;n<5;n++){
+    const p=(t/1600+n*.21)%1,x=90+(n*233)%560,y=170+(n*157)%420,h=(n*77+Math.floor(t/1600+n*.21)*50)%360;
+    g.globalAlpha=1-p;g.fillStyle=`hsl(${h},100%,66%)`;
+    for(let i=0;i<40;i++){const a=i*.157,d=ease(p)*(i%2?170:110);g.fillRect(x+Math.cos(a)*d,y+Math.sin(a)*d+p*p*60,5,5)}
+  }
+  for(let i=0;i<45;i++){const x=(i*167)%720,y=1280-((i*97+t*.04*(1+i%3))%1280);g.globalAlpha=.25+.25*Math.sin(t/300+i);g.fillStyle=i%3?'#ffd36b':'#8ff3ff';g.beginPath();g.arc(x,y,2+i%5,0,7);g.fill()}
+  g.globalAlpha=1;drawRose(g,360,570,250,t,ease(t/6500));drawPhoto(g,360,850,105);
+  for(const p of parts){const y=(p.y+t*p.v)%1280;g.save();g.translate(p.x+Math.sin(t/600+p.x)*30,y);g.rotate(t/700+p.x);g.fillStyle=p.c;g.beginPath();g.ellipse(0,0,13,7,0,0,7);g.fill();g.restore()}
+  const line=(txt,y,size,color)=>{g.font=`800 ${size}px 'Baloo 2',sans-serif`;g.textAlign='center';g.fillStyle=color;g.shadowColor=color;g.shadowBlur=18;g.fillText(txt,360,y,680);g.shadowBlur=0};
+  const rb=g.createLinearGradient(60,0,660,0);for(let i=0;i<=6;i++)rb.addColorStop(i/6,`hsl(${(i*60+t/10)%360},100%,66%)`);
+  line('HAPPY NEW YEAR',125,76,rb);line('🌹 2027 🌹',225,96,rb);
+  line(($('who').value.trim()||sender||'Sonu Shrivastav')+' की तरफ से',985,46,'#fff');
+  const q=Math.floor(t/5000)%3,w=(t%5000)/5000;g.globalAlpha=Math.max(0,Math.min(1,w*5,(1-w)*5));
+  line(LINES[q][0],1065,44,'#ffd36b');line(LINES[q][1],1122,44,'#7ff5ff');
+  g.globalAlpha=1;g.font="800 24px 'Baloo 2',sans-serif";g.textAlign='right';g.fillStyle='#fff';g.fillText('© Sonu Shrivastav',700,38);
+  g.globalAlpha=1;line('Presented by Sonu Shrivastav',1200,30,'#ffd36b');line('ऐसा सॉफ्टवेयर बनवाने के लिए: 8340748532',1245,23,'#eee');
+}
+$('vid').onclick=async()=>{
+  const btn=$('vid'),msg=m=>$('vmsg').textContent=m;
+  const cv=document.createElement('canvas');cv.width=720;cv.height=1280;
+  if(!cv.captureStream||!window.MediaRecorder)return msg('इस ब्राउज़र में वीडियो नहीं बनता, Chrome में खोलें।');
+  btn.disabled=true;$('save').hidden=true;$('vbox').replaceChildren(cv);msg('वीडियो बन रहा है (15 सेकंड), स्क्रीन बंद न करें…');
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();await ac.resume();
+  const dest=ac.createMediaStreamDestination();recOut=dest;
+  const stream=cv.captureStream(30);dest.stream.getAudioTracks().forEach(x=>stream.addTrack(x));
+  const type=['video/mp4','video/webm;codecs=vp8,opus','video/webm'].find(x=>MediaRecorder.isTypeSupported(x));
+  const mr=new MediaRecorder(stream,type?{mimeType:type,videoBitsPerSecond:4e6}:{}),chunks=[];
+  mr.ondataavailable=e=>chunks.push(e.data);
+  mr.onstop=()=>{const kind=(mr.mimeType||type).includes('mp4')?'mp4':'webm';file={name:'happy-new-year-2027.'+kind,blob:new Blob(chunks,{type:'video/'+kind})};recOut=null;btn.disabled=false;$('save').hidden=false;const v=document.createElement('video');v.controls=true;v.playsInline=true;v.src=URL.createObjectURL(file.blob);v.style.cssText='width:min(70vw,270px);display:block;margin:14px auto;border-radius:18px';if(!(window.claude&&window.claude.use)){const l=document.createElement('a');l.className='btn';l.href=v.src;l.download=file.name;l.textContent='⬇️ वीडियो डाउनलोड करें';const h=document.createElement('p');h.textContent='डाउनलोड न हो तो यह पेज Chrome में खोलें।';h.style.marginTop='10px';$('vbox').replaceChildren(v,l,h);$('save').hidden=true}$('sendv').hidden=!(navigator.canShare&&navigator.canShare({files:[new File([file.blob],file.name,{type:file.blob.type})]}));msg('वीडियो तैयार है ✅ नीचे वाले बटन से डाउनलोड करें');};
+  const g=cv.getContext('2d'),parts=Array.from({length:28},()=>({x:R(0,720),y:R(0,1280),v:R(.05,.14),c:`hsl(${R(330,370)},90%,${R(50,70)}%)`}));
+  let n=0;const tone=setInterval(()=>beat(n++),230);
+  const start=performance.now();scene(g,0,parts);mr.start();
+  (function go(now){const t=Math.max(0,(now||start)-start);scene(g,t,parts);if(t<15000)requestAnimationFrame(go);else{clearInterval(tone);mr.stop()}})();
+};
+$('save').onclick=async()=>{
+  const msg=m=>$('vmsg').textContent=m;
+  try{
+    if(window.claude&&window.claude.use){
+      const d=await window.claude.use('downloads');
+      if(!d)return msg('इस लिंक पर डाउनलोड उपलब्ध नहीं है। स्क्रीन रिकॉर्डिंग करें।');
+      await d.save({filename:file.name,data:file.blob});
+    }else{const a=document.createElement('a');a.href=URL.createObjectURL(file.blob);a.download=file.name;document.body.append(a);a.click();a.remove();msg('डाउनलोड शुरू हुआ ✅ फ़ोन के Downloads फ़ोल्डर में देखें')}
+  }catch(e){msg('डाउनलोड नहीं हो पाया ('+(e.code||e.name)+')')}
+};
+
+$('sendv').onclick=async()=>{try{await navigator.share({files:[new File([file.blob],file.name,{type:file.blob.type})]})}catch(e){if(e.name!=='AbortError')$('vmsg').textContent='भेजा नहीं जा सका, डाउनलोड बटन दबाएँ।'}};
+
+/* open in Chrome help */
+if(!(window.claude&&window.claude.use)){
+  const bar=document.createElement('div');bar.style.cssText='position:relative;z-index:6;margin:0 auto 12px;max-width:520px;padding:12px;border-radius:16px;background:#000a;border:1px solid #ffd36b';
+  if(location.protocol!=='https:'){bar.textContent='📥 वीडियो डाउनलोड के लिए: इस फाइल को Chrome में खोलें (⋮ → Open with → Chrome)।';$('vid').closest('section').prepend(bar)}
+  else if(/Android/.test(navigator.userAgent)){const a=document.createElement('a');a.className='btn';a.textContent='🌐 Chrome में खोलें';a.href='intent://'+location.host+location.pathname+(location.hash?'?'+location.hash.slice(1):location.search)+'#Intent;scheme=https;package=com.android.chrome;end';bar.append(a);$('vid').closest('section').prepend(bar)}
+}
+
+/* sharing */
+const base=SHARE_URL||location.href.split('#')[0];
+let url,text,sender='';
+function setSender(name){
+  sender=name;const own=!name,who=name||'Sonu Shrivastav';
+  rainbow($('name'),(own?who.toUpperCase():who)+' की तरफ से');
+  url=base+(own?'':'#from-'+[...new TextEncoder().encode(name)].map(x=>x.toString(16).padStart(2,'0')).join(''));
+  text='🌹 Happy New Year 2027! 🎉\n'+who+' की तरफ से आपके लिए एक खास शुभकामना। यहाँ खोलें 👇';
+  $('link').value=url;
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(text+'\n'+url);
+}
+function fromHash(){
+  let n='';const m=(location.hash||location.search).match(/^[#?]from-((?:[0-9a-f]{2})+)/);
+  if(m)n=new TextDecoder().decode(new Uint8Array(m[1].match(/../g).map(h=>parseInt(h,16)))).slice(0,24);
+  setSender(n.trim());
+}
+fromHash();addEventListener('hashchange',fromHash);
+$('make').onclick=()=>{const n=$('who').value.trim();if(!n)return say('पहले अपना नाम लिखें');setSender(n);$('boom').click();say('आपका Greeting तैयार है 🎉 अब नीचे से भेजें')};
+const midnight=new Date(2027,0,1);
+function tick(){const s=Math.floor((midnight-Date.now())/1000);$('count').innerHTML=s>0?[['घंटे',s/3600],['मिनट',s/60%60],['सेकंड',s%60]].map(([l,v])=>`<span><b>${String(Math.floor(v)).padStart(2,'0')}</b>${l}</span>`).join(''):'<span><b>🎉 2027 आ गया! 🎉</b></span>'}
+tick();setInterval(tick,1000);
+sky.ownerDocument.addEventListener('pointerdown',e=>{if(!e.target.closest('button,a,input'))launch(e.clientX,e.clientY)});
+const say=m=>$('toast').textContent=m;
+async function copy(){
+  try{await navigator.clipboard.writeText(url);say('लिंक कॉपी हो गया ✅')}
+  catch{$('link').select();say(document.execCommand('copy')?'लिंक कॉपी हो गया ✅':'ऊपर के लिंक को दबाकर रखें और Copy करें')}
+}
+$('copy').onclick=copy;
+$('share').onclick=async()=>{
+  if(!navigator.share)return copy();
+  try{await navigator.share({title:'Happy New Year 2027',text,url})}catch(e){if(e.name!=='AbortError')copy()}
+};
+setTimeout(()=>$('load').classList.add('off'),900);
+</script>
+</body>
+</html>
